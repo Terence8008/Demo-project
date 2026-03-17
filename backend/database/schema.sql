@@ -1,0 +1,3 @@
+CREATE DATABASE taskdb;
+CREATE USER taskuser WITH PASSWORD 'strongpassword123';
+GRANT ALL PRIVILEGES ON DATABASE taskdb TO taskuser;

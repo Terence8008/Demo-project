@@ -1,0 +1,17 @@
+# Node modules (frontend)
+frontend/node_modules/
+
+# General Node
+node_modules/
+
+# Environment files
+.env
+
+# Build folders
+build/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
